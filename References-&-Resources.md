@@ -14,4 +14,4 @@
 
 [Table of Contents](Table-of-Contents)
 
-[Contact Us](Contact-Information)
+[Home](Home)
