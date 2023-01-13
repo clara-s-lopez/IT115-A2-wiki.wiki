@@ -1,18 +1,37 @@
 # References & Resources
 * [Linux Wikipedia page](https://en.wikipedia.org/wiki/Linux)
 * [History of Linux Wikipedia page](https://en.wikipedia.org/wiki/History_of_Linux)
-## Page 1 Subject
+## Precursors and Inspiration
 * resource 1 link
 * resource 2 link
-## Page 2 Subject
+## Creation and Early Development
 * resource 1 link
 * resource 2 link
-## Page 3 Subject
+## 21st Century Development
 * resource 1 link
 * resource 2 link
-## Page 4 Subject
-* resource 1 link
-* resource 2 link
+## Linux is Everywhere
+* [11 surprising ways you use Linux every day](https://opensource.com/article/19/8/everyday-tech-runs-linux)
+* [Linux: A Platform for the Cloud](https://www.linux.com/news/linux-platform-cloud/)
+* [The state of Linux in the public cloud for enterprises](https://www.redhat.com/en/resources/state-of-linux-in-public-cloud-for-enterprises)
+* [Why Linux runs 90 percent of the public cloud workload](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload)
+* [Linux on embedded systems Wikipedia page](https://en.wikipedia.org/wiki/Linux_on_embedded_systems)
+* [Linux for mobile devices Wikipedia page](https://en.wikipedia.org/wiki/Linux_for_mobile_devices)
+* [Linux will be the major operating system of 21st century cars](https://www.zdnet.com/article/the-linux-in-your-car-movement-gains-momentum/)
+* [Oracle, Qualcomm Innovation Center, Texas Instruments, and others Support the Connected Car by joining Automotive Grade Linux](https://www.automotivelinux.org/announcements/oracle-qualcomm-innovation-center-texas-instruments-and-others-support-the-connected-car-by-joining-automotive-grade-linux/)
+* [Car manufacturers cooperate to build the car of the future](https://opensource.com/life/16/8/agl-provides-common-open-code-base)
+* [How NASA Designed a Helicopter That Could Fly Autonomously on Mars](https://spectrum.ieee.org/nasa-designed-perseverance-helicopter-rover-fly-autonomously-mars)
+* [Curiosity Rover Controlled by NASA with a Linux Computer](https://linux.softpedia.com/blog/curiosity-rover-controlled-with-a-linux-computer-by-nasa-495914.shtml)
+* [Pleiades Supercomputer](https://www.nas.nasa.gov/hecc/resources/pleiades.html)
+* [International Space Station switches from Windows to Linux, for improved reliability](https://www.extremetech.com/extreme/155392-international-space-station-switches-from-windows-to-linux-for-improved-reliability)
+* [Astrobee Robot Software: A Modern Software System for Space](https://ntrs.nasa.gov/citations/20180003515)
+* [5 Major Developments in Desktop Linux in 2022](https://www.makeuseof.com/major-developments-in-linux-world/)
+* [ChromeOS Wikipedia page](https://en.wikipedia.org/wiki/ChromeOS)
+* [Future Of Linux Operating Systems On Desktop Computers](https://www.linuxandubuntu.com/home/future-of-linux-operating-systems-on-desktop-computers)
+* [Q&A: Understanding the future of Linux game development](https://www.gamedeveloper.com/programming/q-a-understanding-the-future-of-linux-game-development)
+* [A brief tour of the Steam Deck’s Linux implementation](https://arstechnica.com/gaming/2022/02/linux-on-steam-deck-what-you-need-to-know-what-currently-works/)
+* [The future of Linux: Evolving everywhere](https://www.infoworld.com/article/2611057/the-future-of-linux--evolving-everywhere.html)
+* [Linus Torvalds on the future of Linux kernel developers and development](https://www.zdnet.com/article/linus-torvalds-looks-at-the-future-of-linux-kernel-developers-and-development/)
 
 [Table of Contents](Table-of-Contents)
 
