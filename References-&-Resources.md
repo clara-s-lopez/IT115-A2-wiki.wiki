@@ -17,6 +17,7 @@
 * [Why Linux runs 90 percent of the public cloud workload](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload)
 * [Linux on embedded systems Wikipedia page](https://en.wikipedia.org/wiki/Linux_on_embedded_systems)
 * [Linux for mobile devices Wikipedia page](https://en.wikipedia.org/wiki/Linux_for_mobile_devices)
+* [Android (operating system) Wikipedia page](https://en.wikipedia.org/wiki/Android_(operating_system))
 * [Linux will be the major operating system of 21st century cars](https://www.zdnet.com/article/the-linux-in-your-car-movement-gains-momentum/)
 * [Oracle, Qualcomm Innovation Center, Texas Instruments, and others Support the Connected Car by joining Automotive Grade Linux](https://www.automotivelinux.org/announcements/oracle-qualcomm-innovation-center-texas-instruments-and-others-support-the-connected-car-by-joining-automotive-grade-linux/)
 * [Car manufacturers cooperate to build the car of the future](https://opensource.com/life/16/8/agl-provides-common-open-code-base)
