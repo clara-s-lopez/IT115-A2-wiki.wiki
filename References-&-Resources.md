@@ -16,6 +16,7 @@
 * [The state of Linux in the public cloud for enterprises](https://www.redhat.com/en/resources/state-of-linux-in-public-cloud-for-enterprises)
 * [Why Linux runs 90 percent of the public cloud workload](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload)
 * [Linux on embedded systems Wikipedia page](https://en.wikipedia.org/wiki/Linux_on_embedded_systems)
+* [RTLinux Wikipedia page](https://en.wikipedia.org/wiki/RTLinux)
 * [Linux for mobile devices Wikipedia page](https://en.wikipedia.org/wiki/Linux_for_mobile_devices)
 * [Android (operating system) Wikipedia page](https://en.wikipedia.org/wiki/Android_(operating_system))
 * [Linux will be the major operating system of 21st century cars](https://www.zdnet.com/article/the-linux-in-your-car-movement-gains-momentum/)
