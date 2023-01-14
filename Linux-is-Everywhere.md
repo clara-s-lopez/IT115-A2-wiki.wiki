@@ -1,7 +1,7 @@
-As a free and open source project, it should come as no surprise that Linux has been ported to every platform imaginable. 
+As a free and open source software project, it should come as no surprise that Linux has been ported to every platform imaginable.
 
 ## In the cloud
-[As of 2017](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload), 90% of the world's public cloud infrastructure runs Linux. 
+As of 2017, [90% of the world's public cloud infrastructure](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload) runs Linux. 
 
 ## In mobile and embedded devices
 While originally designed for x86 processors, the Linux kernel has been ported to a [variety of architectures](https://en.wikipedia.org/wiki/Linux_on_embedded_systems#History). The low cost and customizability of operating systems based on the Linux kernel has encouraged its widespread adoption by embedded device manufacturers despite its relatively large memory footprint. In some cases, such as [RTLinux](https://en.wikipedia.org/wiki/RTLinux), developers have modified Linux to meet real-time operating system requirements for safety-critical applications.
