@@ -25,6 +25,7 @@
 * [Car manufacturers cooperate to build the car of the future](https://opensource.com/life/16/8/agl-provides-common-open-code-base)
 * [How NASA Designed a Helicopter That Could Fly Autonomously on Mars](https://spectrum.ieee.org/nasa-designed-perseverance-helicopter-rover-fly-autonomously-mars)
 * [Curiosity Rover Controlled by NASA with a Linux Computer](https://linux.softpedia.com/blog/curiosity-rover-controlled-with-a-linux-computer-by-nasa-495914.shtml)
+* [Mars Curiosity. Where is Linux?](https://www.internetnews.com/news/mars-curiosity-where-is-linux/)
 * [Pleiades Supercomputer](https://www.nas.nasa.gov/hecc/resources/pleiades.html)
 * [International Space Station switches from Windows to Linux, for improved reliability](https://www.extremetech.com/extreme/155392-international-space-station-switches-from-windows-to-linux-for-improved-reliability)
 * [Astrobee Robot Software: A Modern Software System for Space](https://ntrs.nasa.gov/citations/20180003515)
