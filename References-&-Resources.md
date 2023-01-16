@@ -36,6 +36,7 @@
 * [Apple loses more ground to Google's Chromebook in education market](https://www.usatoday.com/story/tech/news/2016/01/11/apple-loses-more-ground-googles-chromebook-education-market/78323158/)
 * [Q&A: Understanding the future of Linux game development](https://www.gamedeveloper.com/programming/q-a-understanding-the-future-of-linux-game-development)
 * [A brief tour of the Steam Deck’s Linux implementation](https://arstechnica.com/gaming/2022/02/linux-on-steam-deck-what-you-need-to-know-what-currently-works/)
+* [Valve’s “Steam Play” uses Vulkan to bring more Windows games to Linux](https://arstechnica.com/gaming/2018/08/valves-steam-play-uses-vulkan-to-bring-more-windows-games-to-linux/)
 * [The future of Linux: Evolving everywhere](https://www.infoworld.com/article/2611057/the-future-of-linux--evolving-everywhere.html)
 * [Linus Torvalds on the future of Linux kernel developers and development](https://www.zdnet.com/article/linus-torvalds-looks-at-the-future-of-linux-kernel-developers-and-development/)
 
