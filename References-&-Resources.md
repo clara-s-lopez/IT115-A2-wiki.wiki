@@ -33,6 +33,7 @@
 * [ChromeOS Wikipedia page](https://en.wikipedia.org/wiki/ChromeOS)
 * [Future Of Linux Operating Systems On Desktop Computers](https://www.linuxandubuntu.com/home/future-of-linux-operating-systems-on-desktop-computers)
 * [The Unprecedented Growth of the Chromebook Education Market Share](https://www.parallels.com/blogs/chromebook-education-market-share/) 
+* [Apple loses more ground to Google's Chromebook in education market](https://www.usatoday.com/story/tech/news/2016/01/11/apple-loses-more-ground-googles-chromebook-education-market/78323158/)
 * [Q&A: Understanding the future of Linux game development](https://www.gamedeveloper.com/programming/q-a-understanding-the-future-of-linux-game-development)
 * [A brief tour of the Steam Deck’s Linux implementation](https://arstechnica.com/gaming/2022/02/linux-on-steam-deck-what-you-need-to-know-what-currently-works/)
 * [The future of Linux: Evolving everywhere](https://www.infoworld.com/article/2611057/the-future-of-linux--evolving-everywhere.html)
