@@ -22,7 +22,10 @@ In 2013 the United Space Alliance, which along with NASA manages computers aboar
 Also aboard the ISS, the [Astrobee free-flying robots run the Ubuntu Linux distribution](https://ntrs.nasa.gov/citations/20180003515), selected for its widespread use and the variety of software available through its package manager, Apt.
 
 ## On the desktop
+"The Year of the Linux Desktop" has for decades been a sort of running joke among the operating systems' enthusiasts, but that year may have already arrived, at least in US schools. 
 
+### In schools
+During the Covid-19 pandemic [schools have largely relied on Chromebooks](https://www.cnbc.com/2020/10/25/chromebook-shipment-growth-accelerates-during-coronavirus-pandemic.html), which run the Linux-based ChromeOS, as a cost-effective solution to the problem of remote learning. This was in part due to the chip shortage which affected Intel hardware more than the componenents used for Chromebooks provided by AMD. The low price, ease of use and administration, and access to free web-based apps have allowed Chromebooks [to exceed 51% of the US K-12 market](https://www.usatoday.com/story/tech/news/2016/01/11/apple-loses-more-ground-googles-chromebook-education-market/78323158/) according to a report by Futuresource Consulting.  
 ### Gaming with Linux
 
 ## Future development
