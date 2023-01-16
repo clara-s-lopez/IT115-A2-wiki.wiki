@@ -15,6 +15,9 @@ As cars have evolved to feature sophisticated heads-up display and infotainment 
 At CES 2016 AGL announced a Unified Code Base distribution built specifically for automobiles. It "is supported by a broad community of [participants](https://www.automotivelinux.org/about/members) from the automotive, communications, and semiconductor Industries as well as individual developers." 
 
 ### In space
+Since 2008 NASA has used the SUSE Linux Enterprise Server operating system on it's [Pleiades supercomputer cluster](https://www.nas.nasa.gov/hecc/resources/pleiades.html). It has also used a computer running Linux to [control the Curiosity rover on Mars](https://linux.softpedia.com/blog/curiosity-rover-controlled-with-a-linux-computer-by-nasa-495914.shtml), though the rover itself runs the [proprietary VxWorks real-time operating system](https://www.internetnews.com/news/mars-curiosity-where-is-linux/). However, NASA's use of Linux hasn't been limited to operations on the ground. Ingenuity, a small drone which traveled with Curiosity, [runs Linux and was the first aircraft to fly on Mars](https://spectrum.ieee.org/nasa-designed-perseverance-helicopter-rover-fly-autonomously-mars). 
+  
+In 2013 the United Space Alliance, which along with NASA manages computers aboard the International Space Station, [migrated "key functions" on the dozens of laptops](https://www.extremetech.com/extreme/155392-international-space-station-switches-from-windows-to-linux-for-improved-reliability) on board the space station from Windows XP to Linux "because we needed an operating system that was stable and reliable." In addition, Keith Chuvala of the United Space Alliance said they wanted an operating system that "would give us in-house control. So if we needed to patch, adjust or adapt, we could."
 
 ## On the desktop
 
