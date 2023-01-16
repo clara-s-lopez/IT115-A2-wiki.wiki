@@ -19,6 +19,8 @@ Since 2008 NASA has used the SUSE Linux Enterprise Server operating system on it
   
 In 2013 the United Space Alliance, which along with NASA manages computers aboard the International Space Station, [migrated "key functions" on the dozens of laptops](https://www.extremetech.com/extreme/155392-international-space-station-switches-from-windows-to-linux-for-improved-reliability) on board the space station from Windows XP to Linux "because we needed an operating system that was stable and reliable." In addition, Keith Chuvala of the United Space Alliance said they wanted an operating system that "would give us in-house control. So if we needed to patch, adjust or adapt, we could."
 
+Also aboard the ISS, the [Astrobee free-flying robots run the Ubuntu Linux distribution](https://ntrs.nasa.gov/citations/20180003515), selected for its widespread use and the variety of software available through its package manager, Apt.
+
 ## On the desktop
 
 ### Gaming with Linux
