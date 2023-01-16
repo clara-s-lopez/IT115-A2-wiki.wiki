@@ -39,6 +39,7 @@
 * [Valve’s “Steam Play” uses Vulkan to bring more Windows games to Linux](https://arstechnica.com/gaming/2018/08/valves-steam-play-uses-vulkan-to-bring-more-windows-games-to-linux/)
 * [The future of Linux: Evolving everywhere](https://www.infoworld.com/article/2611057/the-future-of-linux--evolving-everywhere.html)
 * [Linus Torvalds on the future of Linux kernel developers and development](https://www.zdnet.com/article/linus-torvalds-looks-at-the-future-of-linux-kernel-developers-and-development/)
+* [Last of original SCO v IBM Linux lawsuit settled](https://www.zdnet.com/article/last-of-original-sco-v-ibm-linux-lawsuit-settled/)
 
 [Table of Contents](Table-of-Contents)
 
