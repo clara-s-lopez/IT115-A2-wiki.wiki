@@ -23,6 +23,7 @@
 * [Linux will be the major operating system of 21st century cars](https://www.zdnet.com/article/the-linux-in-your-car-movement-gains-momentum/)
 * [Oracle, Qualcomm Innovation Center, Texas Instruments, and others Support the Connected Car by joining Automotive Grade Linux](https://www.automotivelinux.org/announcements/oracle-qualcomm-innovation-center-texas-instruments-and-others-support-the-connected-car-by-joining-automotive-grade-linux/)
 * [Car manufacturers cooperate to build the car of the future](https://opensource.com/life/16/8/agl-provides-common-open-code-base)
+* [Automotive Grade Linux members](https://www.automotivelinux.org/about/members/)
 * [How NASA Designed a Helicopter That Could Fly Autonomously on Mars](https://spectrum.ieee.org/nasa-designed-perseverance-helicopter-rover-fly-autonomously-mars)
 * [Curiosity Rover Controlled by NASA with a Linux Computer](https://linux.softpedia.com/blog/curiosity-rover-controlled-with-a-linux-computer-by-nasa-495914.shtml)
 * [Mars Curiosity. Where is Linux?](https://www.internetnews.com/news/mars-curiosity-where-is-linux/)
@@ -40,7 +41,7 @@
 * [The future of Linux: Evolving everywhere](https://www.infoworld.com/article/2611057/the-future-of-linux--evolving-everywhere.html)
 * [Linus Torvalds on the future of Linux kernel developers and development](https://www.zdnet.com/article/linus-torvalds-looks-at-the-future-of-linux-kernel-developers-and-development/)
 * [Last of original SCO v IBM Linux lawsuit settled](https://www.zdnet.com/article/last-of-original-sco-v-ibm-linux-lawsuit-settled/)
-
+* [SCO Group, Inc. v. International Business Machines Corp. Wikipedia page](https://en.wikipedia.org/wiki/SCO_Group,_Inc._v._International_Business_Machines_Corp.)
 [Table of Contents](Table-of-Contents)
 
 [Home](Home)
