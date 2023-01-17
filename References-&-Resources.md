@@ -23,6 +23,7 @@
 * [Linux: A Platform for the Cloud](https://www.linux.com/news/linux-platform-cloud/)
 * [The state of Linux in the public cloud for enterprises](https://www.redhat.com/en/resources/state-of-linux-in-public-cloud-for-enterprises)
 * [Why Linux runs 90 percent of the public cloud workload](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload)
+* [What is Microsoft doing with Linux? Everything you need to know about its plans for open source](https://www.techrepublic.com/article/what-is-microsoft-doing-with-linux-everything-you-need-to-know-about-its-plans-for-open-source/)
 * [Linux on embedded systems Wikipedia page](https://en.wikipedia.org/wiki/Linux_on_embedded_systems)
 * [BusyBox Wikipedia page](https://en.m.wikipedia.org/wiki/BusyBox)
 * [RTLinux Wikipedia page](https://en.wikipedia.org/wiki/RTLinux)
