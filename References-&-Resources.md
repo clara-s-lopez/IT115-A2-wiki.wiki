@@ -1,21 +1,29 @@
 # References & Resources
+
 * [Linux Wikipedia page](https://en.wikipedia.org/wiki/Linux)
 * [History of Linux Wikipedia page](https://en.wikipedia.org/wiki/History_of_Linux)
+
 ## Precursors and Inspiration
+
 * resource 1 link
 * resource 2 link
 ## Creation and Early Development
+
 * resource 1 link
 * resource 2 link
 ## 21st Century Development
+
 * resource 1 link
 * resource 2 link
+
 ## Linux is Everywhere
+
 * [11 surprising ways you use Linux every day](https://opensource.com/article/19/8/everyday-tech-runs-linux)
 * [Linux: A Platform for the Cloud](https://www.linux.com/news/linux-platform-cloud/)
 * [The state of Linux in the public cloud for enterprises](https://www.redhat.com/en/resources/state-of-linux-in-public-cloud-for-enterprises)
 * [Why Linux runs 90 percent of the public cloud workload](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload)
 * [Linux on embedded systems Wikipedia page](https://en.wikipedia.org/wiki/Linux_on_embedded_systems)
+* [BusyBox Wikipedia page](https://en.m.wikipedia.org/wiki/BusyBox)
 * [RTLinux Wikipedia page](https://en.wikipedia.org/wiki/RTLinux)
 * [Linux for mobile devices Wikipedia page](https://en.wikipedia.org/wiki/Linux_for_mobile_devices)
 * [Android (operating system) Wikipedia page](https://en.wikipedia.org/wiki/Android_(operating_system))
