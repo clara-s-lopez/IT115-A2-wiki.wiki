@@ -47,7 +47,7 @@ Though end users in 2023 still tend to be more familiar with Microsoft and Apple
 
 > Linux is emerging beyond that of a packaged or flexible operating system to become more of an infrastructure platform. With this, we see developers and architects using Linux to build next-generation solutions, and creating next-generation enterprise architectures.
 
-The last of the most significant legal challenge to Linux, [SCO v. IBM](https://en.wikipedia.org/wiki/SCO_Group,_Inc._v._International_Business_Machines_Corp.), [has been settled](https://www.zdnet.com/article/last-of-original-sco-v-ibm-linux-lawsuit-settled/) as of November 5, 2021. While Xinuos filed a new suit against IBM in March 31, 2021, [this court order](https://www.scribd.com/document/538148598/IBM-1182#) marks the end of a 20 year campaign that spread fear, uncertainty, and doubt among Linux developers.
+The last of the most significant legal challenge to Linux, [SCO v. IBM](https://en.wikipedia.org/wiki/SCO_Group,_Inc._v._International_Business_Machines_Corp.), has been settled [as of November 5, 2021](https://www.zdnet.com/article/last-of-original-sco-v-ibm-linux-lawsuit-settled/). While Xinuos filed a new suit against IBM in March 31, 2021, [this court order](https://www.scribd.com/document/538148598/IBM-1182#) marks the end of a 20 year campaign that spread fear, uncertainty, and doubt among Linux developers.
 
 In the 2020s, Covid-19 hasn't affected kernel development, though the developers as a group have aged and moved on to maintenance and management. The project still attracts new developers, but finding new maintainers has been a challenge [According to Linus Torvalds](https://www.zdnet.com/article/linus-torvalds-looks-at-the-future-of-linux-kernel-developers-and-development/):
 
