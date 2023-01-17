@@ -19,6 +19,7 @@
 ## Linux is Everywhere
 
 * [11 surprising ways you use Linux every day](https://opensource.com/article/19/8/everyday-tech-runs-linux)
+* [Visual family tree of linux distributions](https://distrowatch.com/dwres.php?resource=family-tree)
 * [Linux: A Platform for the Cloud](https://www.linux.com/news/linux-platform-cloud/)
 * [The state of Linux in the public cloud for enterprises](https://www.redhat.com/en/resources/state-of-linux-in-public-cloud-for-enterprises)
 * [Why Linux runs 90 percent of the public cloud workload](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload)
@@ -39,12 +40,14 @@
 * [International Space Station switches from Windows to Linux, for improved reliability](https://www.extremetech.com/extreme/155392-international-space-station-switches-from-windows-to-linux-for-improved-reliability)
 * [Astrobee Robot Software: A Modern Software System for Space](https://ntrs.nasa.gov/citations/20180003515)
 * [5 Major Developments in Desktop Linux in 2022](https://www.makeuseof.com/major-developments-in-linux-world/)
+* [Desktop Linux Market Share: December 2022](https://itsfoss.com/linux-market-share/)
 * [ChromeOS Wikipedia page](https://en.wikipedia.org/wiki/ChromeOS)
 * [Future Of Linux Operating Systems On Desktop Computers](https://www.linuxandubuntu.com/home/future-of-linux-operating-systems-on-desktop-computers)
 * [The Unprecedented Growth of the Chromebook Education Market Share](https://www.parallels.com/blogs/chromebook-education-market-share/) 
 * [Apple loses more ground to Google's Chromebook in education market](https://www.usatoday.com/story/tech/news/2016/01/11/apple-loses-more-ground-googles-chromebook-education-market/78323158/)
 * [Q&A: Understanding the future of Linux game development](https://www.gamedeveloper.com/programming/q-a-understanding-the-future-of-linux-game-development)
 * [A brief tour of the Steam Deck’s Linux implementation](https://arstechnica.com/gaming/2022/02/linux-on-steam-deck-what-you-need-to-know-what-currently-works/)
+* [SteamOS original page](https://store.steampowered.com/steamos)
 * [Valve’s “Steam Play” uses Vulkan to bring more Windows games to Linux](https://arstechnica.com/gaming/2018/08/valves-steam-play-uses-vulkan-to-bring-more-windows-games-to-linux/)
 * [The future of Linux: Evolving everywhere](https://www.infoworld.com/article/2611057/the-future-of-linux--evolving-everywhere.html)
 * [Linus Torvalds on the future of Linux kernel developers and development](https://www.zdnet.com/article/linus-torvalds-looks-at-the-future-of-linux-kernel-developers-and-development/)
