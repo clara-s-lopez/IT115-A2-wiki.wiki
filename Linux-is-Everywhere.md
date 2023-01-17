@@ -1,4 +1,4 @@
-As a free and open source software project started by hackers in the 90s and picked up by major corporations in the 2000s, it should come as no surprise that as of 2023 Linux has been ported to every platform imaginable. While this has led to development being fragmented among many branches, some of these branches have seen widely adopted.
+As a free and open source software project started by hackers in the 90s and picked up by major corporations in the 2000s, it should come as no surprise that as of 2023 Linux has been ported to every platform imaginable. While this has led to development being fragmented among many branches, some of these branches have been widely adopted.
 
 ## In the cloud
 As of 2017 [90% of the world's public cloud infrastructure](https://www.cbtnuggets.com/blog/certifications/open-source/why-linux-runs-90-percent-of-the-public-cloud-workload) runs Linux. 
