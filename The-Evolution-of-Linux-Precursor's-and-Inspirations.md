@@ -12,7 +12,7 @@
 
  [The kernel is the heart of the OS and acts as an interface between the user and hardware. Each kernel subsystem has certain features like concurrency, virtual memory, paging, and a virtual file system.](https://www.softwaretestinghelp.com/unix-vs-linux/)
 
-# A group of researchers got together in the 60's and knew that having computer usage by the public could be done, just how? After ongoing efforts and drastic problems, the group moved in their own directions. [UNIX](https://en.wikipedia.org/wiki/Unix) idea started in the late 60's by one of those researchers named [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) when he was working at an innovative factory called Bell [(AT&T)](https://en.wikipedia.org/wiki/AT%26T). As he continued the research and worked endlessly on a programming interface. It turned out to be the world's largest operating system today. 
+### A group of researchers got together in the 60's and knew that having computer usage by the public could be done, just how? After ongoing efforts and drastic problems, the group moved in their own directions. [UNIX](https://en.wikipedia.org/wiki/Unix) idea started in the late 60's by one of those researchers named [Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson) when he was working at an innovative factory called Bell [(AT&T)](https://en.wikipedia.org/wiki/AT%26T). As he continued the research and worked endlessly on a programming interface. It turned out to be the world's largest operating system today. 
 
  >It's always good to take an orthogonal view of something. It develops ideas. 
  --[Ken Thompson](https://en.wikipedia.org/wiki/Ken_Thompson)
