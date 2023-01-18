@@ -8,7 +8,7 @@
 
 ---
 ### How did [UNIX](https://en.wikipedia.org/wiki/Unix) become [LINUX](https://en.wikipedia.org/wiki/Linux)? To put it simply, [UNIX](https://en.wikipedia.org/wiki/Unix), is the reason [Linus Torvalds](https://en.wikipedia.org/wiki/Linus_Torvalds) created [LINUX](https://en.wikipedia.org/wiki/Linux) Let's go all the way back and get all the dust out, before the 90's. There is this thing called a [Kernel](https://en.wikipedia.org/wiki/Kernel_%28operating_system%29). Is it hardware or is it software, it's definitely not corn that you eat.
- ![Kernel](Kernel.png) 
+  [Kernel](kernel2.png) 
 
  [The kernel is the heart of the OS and acts as an interface between the user and hardware. Each kernel subsystem has certain features like concurrency, virtual memory, paging, and a virtual file system.](https://www.softwaretestinghelp.com/unix-vs-linux/)
 
