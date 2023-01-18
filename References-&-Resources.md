@@ -9,8 +9,13 @@
 * resource 2 link
 ## Creation and Early Development
 
-* resource 1 link
-* resource 2 link
+* [All About Linux 2008: Great Moments in Linux History](https://techcrunch.com/2008/03/25/all-about-linux-2008-great-moments-in-linux-history/)
+* [Notes for linux release 0.01](https://mirrors.edge.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.01)
+* [Linux: from a hobby to a collaborative tech revolution](https://www.stackscale.com/blog/linux/)
+* [Linux Turns 30: How A Hobby Project Conquered the World](https://www.howtogeek.com/754345/linux-turns-30-how-a-hobby-project-conquered-the-world/)
+* [Linux: The Origin Story](https://www.youtube.com/watch?v=s7u7jBwIocU)
+* [Magnificent Evolution of Linux: From 1991 to 2021](https://hostry.com/blog/magnificent-evolution-of-linux-from-1991-to-2021/?d=1)
+* [What is Slackware Linux?](http://www.slackware.com/info/)
 ## 21st Century Development
 
 * resource 1 link
