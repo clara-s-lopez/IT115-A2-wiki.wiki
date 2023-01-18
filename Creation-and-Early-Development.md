@@ -1,1 +1,2 @@
-# Creation and Early Development
+In 1991, a young computer science student by the name of **Linus Torvalds** embarked on a journey that would change the world of technology forever. As a hobby project, Linus began developing a new operating system, which he initially called "Freax"[[1]](https://techcrunch.com/2008/03/25/all-about-linux-2008-great-moments-in-linux-history/) and later rebranded as Linux. The source code of the operating system was released under the GNU General Public License[[2]](https://mirrors.edge.kernel.org/pub/linux/kernel/Historic/old-versions/RELNOTES-0.01), making it free and open-source for anyone to use, modify, and distribute.
+## Collaboration
