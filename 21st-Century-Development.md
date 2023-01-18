@@ -1,3 +1,7 @@
+# Fedora
+
+In 2003, Fedora was created as a fork of Red Hat Linux. Red Hat is a distribution geared towards commercial users, and offers workstation and server installations. Fedora was intended to be a free, open source version of Red Hat that was available without a commercial subscription. It is also a more dynamic and fast moving distribution than Red Hat. Fedora incorporates additional packages and pushes new features to users sooner than other distributions. It was a natural choice for developers looking to develop on the cutting edge of Linux, and is still popular today.
+
 # Ubuntu
 
 On October 20th, 2004, the first version of Ubuntu was released. Ubuntu was created as a fork of the popular Linux distribution Debian, and it provided a desktop environment that was similar to those offered by Apple and Microsoft. As a result, it quickly became one of the most popular Linux distributions. Ubuntu also came packaged with other free and open source software. With tools like Open Office and Gimp, users could edit photographs and do word processing out of the box.
