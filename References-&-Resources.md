@@ -5,8 +5,9 @@
 
 ## Precursors and Inspiration
 
-* resource 1 link
-* resource 2 link
+* Reference 1
+* Reference 2
+
 ## Creation and Early Development
 
 * [All About Linux 2008: Great Moments in Linux History](https://techcrunch.com/2008/03/25/all-about-linux-2008-great-moments-in-linux-history/)
@@ -16,10 +17,15 @@
 * [Linux: The Origin Story](https://www.youtube.com/watch?v=s7u7jBwIocU)
 * [Magnificent Evolution of Linux: From 1991 to 2021](https://hostry.com/blog/magnificent-evolution-of-linux-from-1991-to-2021/?d=1)
 * [What is Slackware Linux?](http://www.slackware.com/info/)
+
 ## 21st Century Development
 
-* resource 1 link
-* resource 2 link
+* [Understanding Linux](https://www.redhat.com/en/topics/linux)
+* [Fedora and Red Hat Enterprise Linux](https://docs.fedoraproject.org/en-US/quick-docs/fedora-and-red-hat-enterprise-linux/)
+* [Ubuntu: The Operating System of Everyone](https://www.ionos.com/digitalguide/server/know-how/ubuntu-the-linux-system-for-everyone/)
+* [Ubuntu Flavors](https://ubuntu.com/desktop/flavours)
+* [Android (operating system) - Wikipedia](https://en.wikipedia.org/wiki/Android_(operating_system))
+* [Google’s making a list: Android OEMs to be ranked, shamed by update speed](https://arstechnica.com/gadgets/2016/05/google-hopes-to-shame-slow-android-oems-with-update-rankings/)
 
 ## Linux is Everywhere
 
