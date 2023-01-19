@@ -6,7 +6,7 @@ In 2003, Fedora was created as a fork of Red Hat Linux. Red Hat is a distributio
 
 On October 20th, 2004, the first version of Ubuntu was released. Ubuntu was created as a fork of the popular Linux distribution Debian, and it provided a desktop environment that was similar to those offered by Apple and Microsoft. As a result, it quickly became one of the most popular Linux distributions. Ubuntu also came packaged with other free and open source software. With tools like Open Office and Gimp, users could edit photographs and do word processing out of the box[[3]](https://ubuntu.com/download).
 
-Today, Ubuntu is still the first choice for those looking to install Linux. It offers a variety of install options including a stripped down server version. Ubuntu Server is a common choice for web servers and cloud computing. It removed the overhead of desktop GUIs and applications while retaining the stability and security of Ubuntu. Finally, Ubuntu also served as the base for the popular distribution Linux Mint.
+Today, Ubuntu is still the first choice for those looking to install Linux. It offers a variety of install options including a stripped down server version. Ubuntu Server is a common choice for web servers and cloud computing. It removed the overhead of desktop GUIs and applications while retaining the stability and security of Ubuntu. Finally, Ubuntu also served as the basis for another popular distribution, Linux Mint.
 
 ## Android
 
